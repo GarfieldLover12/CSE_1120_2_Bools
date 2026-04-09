@@ -3,6 +3,7 @@
 #include <stdbool.h>
 #include <stdlib.h>
 #include <time.h>
+#include <unistd.h>
 int main(void) {
     srand((unsigned int)time(NULL));
     int RandNum = rand() % 50;//pretty bad chances
@@ -60,7 +61,7 @@ int main(void) {
         }
         return 0;
     }
-    printf("%i", RandNum);
+    //printf("%i", RandNum);
     //////////////////////////////////////////BARRIEAR ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
     //now i'll ask 5 questions and store the answers in order to print off a response that relates to the answer chosen
     printf("\n\nit appears you have survived my previous questions\nI swear those were too challenging for a mear mortal\n");
@@ -73,7 +74,7 @@ int main(void) {
     scanf(" %c", &response);
     WizzardOfRandomness_COOL = (response == 'y');
     if (!WizzardOfRandomness_COOL) {
-        printf("*the wizard croed*");//you made him cried:(
+        printf("*the wizard croed*\n");//you made him cried:(
     }else printf("correct");
 
 
@@ -82,7 +83,8 @@ int main(void) {
     PICKLES_GOOD = (response == 'n');
 if (!PICKLES_GOOD) {
     //KILL THE USER NOW!!!!!!!!!
-    printf("you disgust me");
+    printf("you disgust me\n");
+    printf("(please note, there are more questions for non pickle enjoyers)");
     return 0;
 } if (PICKLES_GOOD) {
     printf("i knew i could trust you, those picklers disgust me");//is he allowed to say that?
@@ -93,19 +95,48 @@ if (!PICKLES_GOOD) {
     FAVOURITE_COLOUR = (response == 'y');
 if (FAVOURITE_COLOUR)printf("correct, it is yellow");
     else printf("silly billy, 'no' is not a colour");
+sleep(1);
 
-//the answer is yes because reddit told me????
+   //nake it sleep for half a second after each line, just so that it's easier to read!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!
+    printf("\n\n\nConsidering the theoretical framework of the Ship of Theseus paradox,");
+    printf("\nwhich posits that if an object has all of its components replaced,");
+    printf("\nit remains fundamentally the same object, ");
+    sleep(1);
+    printf("\nand applying this to a scenario where a human subject (Subject A) undergoes a gradual, ");
+    printf("\nmolecule-by-molecule replacement of their entire organic body with synthetic materials over a period of ten years, ");
+    sleep(1);
+    printf("\nsuch that at no point in time is the subject technically 'dead' or unconscious during the process, ");
+    printf("\nand their memories, personality traits, and consciousness");
+    printf("\nare observed to remain functionally continuous and identical to the original organic state, ");
+    sleep(1);
+    printf("\ndespite the fact that every single cell has been replaced by a durable,");
+    printf("\nsimulated equivalent\nwould you,");
+    printf("\nbased solely on the continuity of consciousness rather than biological composition, ");
+    printf("\ndefine Subject A as being functionally and legally the exact same 'living person' ");
+    printf("\nat the end of the ten years as they were at the beginning?");
+    printf("\ny/n?");
+//i took this question from mreddit
+    //the answer is yes becasue i was told in a dream
     //but i also think the ship of theseous is still the same ship because it still represnts the ship and does the exact same job as the ship
-    printf("\n\n\nConsidering the theoretical framework of the Ship of Theseus paradox, \nwhich posits that if an object has all of its components replaced, \nit remains fundamentally the same object, \nand applying this to a scenario where a human subject (Subject A) undergoes a gradual, \nmolecule-by-molecule replacement of their entire organic body with synthetic materials over a period of ten years, \nsuch that at no point in time is the subject technically 'dead' or unconscious during the process, \nand their memories, personality traits, and consciousness \nare observed to remain functionally continuous and identical to the original organic state, \ndespite the fact that every single cell has been replaced by a durable, \nsimulated equivalent—would you, \nbased solely on the continuity of consciousness rather than biological composition, \ndefine Subject A as being functionally and legally the exact same 'living person' \nat the end of the ten years as they were at the beginning?\n\ny/n\n");
+
+
     scanf(" %c", &response);
     TERRIBLE_QUESTION = (response == 'y');
     if (TERRIBLE_QUESTION) {//im sorry to confess this, but this answer was made using ai. I was going to rewrite it in my own words but using the points ai said, but i realized it would've taken too long. I might do it later
-        printf("The problem can be analyzed through the framework of the Ship of Theseus, \nwhich challenges the notion that material composition is the defining criterion of identity.\nIf an entity can undergo complete replacement of its components while maintaining continuity of structure and function, \nthen identity may be grounded in persistence rather than substance.\nWhen applied to a human subject undergoing gradual, molecule-by-molecule replacement, \nthe condition of uninterrupted continuity becomes central to the analysis.\nAt no point in the process does the subject experience death, discontinuity, or loss of consciousness, \nensuring a continuous causal chain of mental states.\nThis perspective aligns with the theory of personal identity advanced by John Locke, \nwhich locates identity in continuity of consciousness, particularly through memory.\nBecause the subject retains memories, personality traits, and subjective awareness throughout the transformation, \npsychological continuity is preserved.\nObjections based on biological essentialism argue that a human being is fundamentally an organic organism, \nand that replacing all biological material constitutes the end of that organism.\nHowever, such objections are weakened by the fact that biological systems naturally undergo continuous material turnover, \nindicating that identity does not depend on static physical components.\nThe distinction between natural and synthetic replacement therefore appears to be a difference of degree rather than a difference of kind.\nFrom a phenomenological standpoint, \nuninterrupted subjective experience implies that the subject never undergoes a transition into a numerically distinct self.\nThe persistence of first-person awareness supports the interpretation of identity as a continuous process rather than a fixed substance.\nA further distinction can be drawn between numerical identity and functional identity, \nwhere the latter emphasizes equivalence in behavior, cognition, and memory.\nUnder conditions of perfect functional continuity, the subject remains indistinguishable from their prior state in all operationally meaningful respects.\nLegal identity, which depends on continuity of memory, responsibility, and social relations, would also remain intact under these conditions.\nNo legal framework relies on the preservation of original material composition as a criterion for personhood.\nGiven the absence of any interruption in consciousness and the preservation of all psychologically relevant features, there is no identifiable point at which the original subject ceases to exist.\nConsequently, if continuity of consciousness is taken as the primary criterion of identity, the subject must be regarded as the same person throughout the process.\nThe conclusion follows that, within this framework, complete material replacement does not negate personal identity so long as psychological and experiential continuity are preserved.\n\n");
-    }
+        printf("\nwell looking at this question in relation to the ship of theseus");
+        printf("\nThe definition of theseus's ship is based on it's materials");
+        printf("\nnot it's ability...");
+        printf("\nyet this question is based on the continuity of consciousness");
+        printf("\nso  simply based on the fact that the things that make a person mentally unique are kept");
+        printf("\nthus it is the same person");
+        printf("\nthe only difference is their perceived molecular level");
+        printf("\nBased on this, the answer would've been no.");
+        printf("\nNEXT QUESTION!!!!");
+        }
     if (!TERRIBLE_QUESTION) {
         printf("WRONG!!!\nthe materials don't matter\nyou are your own person, no matter whose skin your in\nso pick and choose");
     }
-
+    sleep(1);
     printf("\nIs Harrison the best coder ever???\n");//change this to a really long yes or no riddle
     scanf(" %c", &response);
     HarrisonBestCoderEver = (response == 'n');
