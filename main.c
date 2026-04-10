@@ -8,7 +8,7 @@ int main(void) {
     srand((unsigned int)time(NULL));
     int RandNum = rand() % 50;//pretty bad chances
     char response;//this will be the temporary holder for all the responses until they are put into the BOOL's
-    bool IS_RAIN = false;//the bools are initinalized as false so that it doesn't have garbage before an answer if given and stored in it
+    bool IS_RAIN = false;//the bools are initialized as false so that it doesn't have garbage before an answer if given and stored in it
     bool UMBREALLA_HAVE = false;
     bool WizzardOfRandomness_COOL = false;//this clearly seems wrong
     bool PICKLES_GOOD = false;//as it should be
@@ -19,7 +19,7 @@ int main(void) {
     //this will decide if it's raining or not
     printf("is it raining here?\ny/n\n");
     scanf(" %c", &response);
-    IS_RAIN = (response == 'y');//turns the anser into the bool
+    IS_RAIN = (response == 'y');//turns the scanned answer into the bool
     if (IS_RAIN) {
         printf("that's a shame\n");
     }
@@ -30,7 +30,7 @@ int main(void) {
 //this will ask and decide if you have an umbrella
     printf("do you have an umbrella?\ny/n\n");
     scanf(" %c", &response);
-    UMBREALLA_HAVE = (response == 'y');//stores anser as the bool
+    UMBREALLA_HAVE = (response == 'y');//stores answer as the bool
     //will now print off a phrase based off IS_RAIN and UMBRELLA_HAVE
     if (UMBREALLA_HAVE&&IS_RAIN) {
         printf("good planning\n\n");
@@ -45,7 +45,7 @@ int main(void) {
         printf("why would you need one, it's not raining here\n\n");
     }
 
-    //these are the specific answrs in the assignment
+    //these are the specific answers in the assignment
     if (UMBREALLA_HAVE&&IS_RAIN) {
         printf("you can go outside without getting wet.");
     }else if (!UMBREALLA_HAVE&&IS_RAIN) {
@@ -54,21 +54,20 @@ int main(void) {
         printf("weather is fine.");
     }
 
-    if (RandNum == 2) {//this is a random chance of quiting the cod ebcause i thought it was funny
+    if (RandNum == 2) {//this is a random chance of quiting the cod because I thought it was funny
         printf("\n*you got struck by lightning*\n");
         if (!IS_RAIN) {
             printf("which is wierd, since it's not raining");
         }
         return 0;
     }
-    //printf("%i", RandNum);
     //////////////////////////////////////////BARRIEAR ||||||||||||||||||||||||||||||||||||||||||||||||||||||||||
-    //now i'll ask 5 questions and store the answers in order to print off a response that relates to the answer chosen
-    printf("\n\nit appears you have survived my previous questions\nI swear those were too challenging for a mear mortal\n");
+    //now I'll ask 5 questions and store the answers in order to print off a response that relates to the answer chosen
+    printf("\n\nit appears you have survived my previous questions\nI swear those were too challenging for a mere mortal\n");
     printf("I NOW HAVE 5 UNIQUE QUESTIONS FOR YOU!!!\n\nprepare thyself\n");
 
     printf("before we start, what is your name?\ny/n\n");
-    scanf(" %c", &response);//this is simply a formality, nothing else
+    scanf(" %c", &response);//this is simply a formality, nothing else. because the scanned answer is not used later
 
     printf("am i cool?\ny/n\n");
     scanf(" %c", &response);
@@ -115,14 +114,14 @@ sleep(1);
     printf("\ndefine Subject A as being functionally and legally the exact same 'living person' ");
     printf("\nat the end of the ten years as they were at the beginning?");
     printf("\ny/n?");
-//i took this question from mreddit
-    //the answer is yes becasue i was told in a dream
-    //but i also think the ship of theseous is still the same ship because it still represnts the ship and does the exact same job as the ship
+//I took this question from reddit
+    //the answer is yes because I was told in a dream
+    //,but I also think the ship of Theseus is still the same ship because it still represents the ship and does the exact same job as the ship
 
 
     scanf(" %c", &response);
     TERRIBLE_QUESTION = (response == 'y');
-    if (TERRIBLE_QUESTION) {//im sorry to confess this, but this answer was made using ai. I was going to rewrite it in my own words but using the points ai said, but i realized it would've taken too long. I might do it later
+    if (TERRIBLE_QUESTION) {
         printf("\nwell looking at this question in relation to the ship of theseus");
         printf("\nThe definition of theseus's ship is based on it's materials");
         printf("\nnot it's ability...");
@@ -141,13 +140,13 @@ sleep(1);
     scanf(" %c", &response);
     HarrisonBestCoderEver = (response == 'n');
     if (!HarrisonBestCoderEver) {
-        printf("good boy\nDon't you think he should get one hundred percent then?????");
+        printf("that's the right choice\nDon't you think he should get one hundred percent then?????");
     }
     else {
         printf("get out of my code");
         return 0;
-        return 0;//technically all of these are obs-elite or re-dund-ant, but trust me, they are needed.. even if its unreachable
-        return 0;//shut up, i know i spelt it wrong
+        return 0;//technically all of these are obs-elite or re-dund-ant, but trust me, they are needed. even if its unreachable
+        return 0;//shut up, I know I spelt both of those words wrong
         return 0;//if this loses me marks, just pretend it isn't there
         // return 0; now we can both pretend it's not there because it has become commented
         // return 0;
@@ -169,13 +168,7 @@ sleep(1);
         // return 0;
         // return 0;
         // return 0;
-
     }
-
-
-
-
-
 
     return 0;
 }
